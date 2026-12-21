@@ -81,7 +81,7 @@ core = [
     "ipython==9.18.1",
 
     ## Progress bars and system introspection.
-    "tqdm==4.70.1",
+    "tqdm==4.70.2",
     "natsort==8.4.0",
     "psutil==7.2.2",
     "py-cpuinfo==9.0.0",
